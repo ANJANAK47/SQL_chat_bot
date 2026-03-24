@@ -1,0 +1,21 @@
+langchain
+langchain-community
+langchain-ollama
+langgraph
+mcp
+sentence-transformers
+faiss-cpu
+mysql-connector-python
+scikit-learn
+pandas
+numpy
+streamlit
+python-dotenv
+pydantic
+# New packages for multimodal support
+openai-whisper
+PyPDF2
+python-docx
+openpyxl
+SpeechRecognition
+pyaudio
